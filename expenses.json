@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "EXP-001",
+    "date": "2026-06-03",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 38500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-002",
+    "date": "2026-06-03",
+    "category": "Hiburan",
+    "merchant": "Steam",
+    "amount": 32000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-003",
+    "date": "2026-06-05",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 28000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-004",
+    "date": "2026-06-05",
+    "category": "Transportasi",
+    "merchant": "Grab",
+    "amount": 21000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-005",
+    "date": "2026-06-06",
+    "category": "Belanja",
+    "merchant": "Shopee",
+    "amount": 276000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-006",
+    "date": "2026-06-07",
+    "category": "Belanja",
+    "merchant": "Shopee",
+    "amount": 43000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-007",
+    "date": "2026-06-08",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 41500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-008",
+    "date": "2026-06-09",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 22500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-009",
+    "date": "2026-06-10",
+    "category": "Belanja",
+    "merchant": "Tokopedia",
+    "amount": 298000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-010",
+    "date": "2026-06-10",
+    "category": "Belanja",
+    "merchant": "Tokopedia",
+    "amount": 274000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-011",
+    "date": "2026-06-11",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 16500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-012",
+    "date": "2026-06-12",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 35000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-013",
+    "date": "2026-06-13",
+    "category": "Tagihan",
+    "merchant": "Telkomsel",
+    "amount": 297500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-014",
+    "date": "2026-06-14",
+    "category": "Belanja",
+    "merchant": "Uniqlo",
+    "amount": 181500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-015",
+    "date": "2026-06-14",
+    "category": "Transportasi",
+    "merchant": "Pertamina",
+    "amount": 41500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-016",
+    "date": "2026-06-16",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 39000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-017",
+    "date": "2026-06-17",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 55500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-018",
+    "date": "2026-06-20",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 14500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-019",
+    "date": "2026-06-20",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 48500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-020",
+    "date": "2026-06-22",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 112000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-021",
+    "date": "2026-06-22",
+    "category": "Transportasi",
+    "merchant": "Pertamina",
+    "amount": 29500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-022",
+    "date": "2026-06-22",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 54500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-023",
+    "date": "2026-06-22",
+    "category": "Tagihan",
+    "merchant": "IndiHome",
+    "amount": 261500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-024",
+    "date": "2026-06-22",
+    "category": "Pendidikan",
+    "merchant": "Gramedia",
+    "amount": 168000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-025",
+    "date": "2026-06-23",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 41500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-026",
+    "date": "2026-06-24",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 28500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-027",
+    "date": "2026-06-24",
+    "category": "Transportasi",
+    "merchant": "Pertamina",
+    "amount": 24500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-028",
+    "date": "2026-06-25",
+    "category": "Tagihan",
+    "merchant": "Telkomsel",
+    "amount": 73000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-029",
+    "date": "2026-06-26",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 24500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-030",
+    "date": "2026-06-26",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 49000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-031",
+    "date": "2026-07-01",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 30000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-032",
+    "date": "2026-07-02",
+    "category": "Pendidikan",
+    "merchant": "Fotokopi Kampus",
+    "amount": 51500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-033",
+    "date": "2026-07-03",
+    "category": "Tagihan",
+    "merchant": "Telkomsel",
+    "amount": 155500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-034",
+    "date": "2026-07-04",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 38000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-035",
+    "date": "2026-07-05",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 41000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-036",
+    "date": "2026-07-05",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 51500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-037",
+    "date": "2026-07-05",
+    "category": "Transportasi",
+    "merchant": "Grab",
+    "amount": 14500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-038",
+    "date": "2026-07-06",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 44000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-039",
+    "date": "2026-07-06",
+    "category": "Belanja",
+    "merchant": "Shopee",
+    "amount": 254500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-040",
+    "date": "2026-07-06",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 52000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-041",
+    "date": "2026-07-08",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 50500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-042",
+    "date": "2026-07-10",
+    "category": "Hiburan",
+    "merchant": "CGV",
+    "amount": 74000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-043",
+    "date": "2026-07-11",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 20000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-044",
+    "date": "2026-07-11",
+    "category": "Tagihan",
+    "merchant": "IndiHome",
+    "amount": 105500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-045",
+    "date": "2026-07-11",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 18500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-046",
+    "date": "2026-07-13",
+    "category": "Hiburan",
+    "merchant": "CGV",
+    "amount": 149000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-047",
+    "date": "2026-07-15",
+    "category": "Hiburan",
+    "merchant": "CGV",
+    "amount": 33000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-048",
+    "date": "2026-07-15",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 23500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-049",
+    "date": "2026-07-16",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 35000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-050",
+    "date": "2026-07-16",
+    "category": "Hiburan",
+    "merchant": "Netflix",
+    "amount": 63000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-051",
+    "date": "2026-07-16",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 39000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-052",
+    "date": "2026-07-17",
+    "category": "Pendidikan",
+    "merchant": "Udemy",
+    "amount": 168000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-053",
+    "date": "2026-07-17",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 46500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-054",
+    "date": "2026-07-17",
+    "category": "Tagihan",
+    "merchant": "PDAM",
+    "amount": 223500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-055",
+    "date": "2026-07-19",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 25500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-056",
+    "date": "2026-07-20",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 56500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-057",
+    "date": "2026-07-21",
+    "category": "Belanja",
+    "merchant": "Tokopedia",
+    "amount": 199000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-058",
+    "date": "2026-07-23",
+    "category": "Belanja",
+    "merchant": "Shopee",
+    "amount": 127000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-059",
+    "date": "2026-07-23",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 20000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-060",
+    "date": "2026-07-24",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 34000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-061",
+    "date": "2026-07-25",
+    "category": "Hiburan",
+    "merchant": "Steam",
+    "amount": 103000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-062",
+    "date": "2026-07-27",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 44500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-063",
+    "date": "2026-07-27",
+    "category": "Belanja",
+    "merchant": "Alfamart",
+    "amount": 279000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-064",
+    "date": "2026-07-28",
+    "category": "Kesehatan",
+    "merchant": "Klinik Kampus",
+    "amount": 190000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-065",
+    "date": "2026-07-31",
+    "category": "Transportasi",
+    "merchant": "Grab",
+    "amount": 11000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-066",
+    "date": "2026-08-02",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 33000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-067",
+    "date": "2026-08-02",
+    "category": "Transportasi",
+    "merchant": "Parkir",
+    "amount": 22000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-068",
+    "date": "2026-08-05",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 20000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-069",
+    "date": "2026-08-05",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 19000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-070",
+    "date": "2026-08-06",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 59500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-071",
+    "date": "2026-08-06",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 23500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-072",
+    "date": "2026-08-06",
+    "category": "Transportasi",
+    "merchant": "Pertamina",
+    "amount": 27500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-073",
+    "date": "2026-08-07",
+    "category": "Transportasi",
+    "merchant": "Grab",
+    "amount": 29500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-074",
+    "date": "2026-08-09",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 34000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-075",
+    "date": "2026-08-10",
+    "category": "Belanja",
+    "merchant": "Uniqlo",
+    "amount": 43500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-076",
+    "date": "2026-08-12",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 88000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-077",
+    "date": "2026-08-13",
+    "category": "Belanja",
+    "merchant": "Uniqlo",
+    "amount": 78000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-078",
+    "date": "2026-08-15",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 52000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-079",
+    "date": "2026-08-15",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 17000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-080",
+    "date": "2026-08-16",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 32000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-081",
+    "date": "2026-08-16",
+    "category": "Belanja",
+    "merchant": "Tokopedia",
+    "amount": 118500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-082",
+    "date": "2026-08-16",
+    "category": "Kesehatan",
+    "merchant": "Apotek K24",
+    "amount": 20000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-083",
+    "date": "2026-08-17",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 45000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-084",
+    "date": "2026-08-17",
+    "category": "Kesehatan",
+    "merchant": "Apotek K24",
+    "amount": 125500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-085",
+    "date": "2026-08-18",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 19000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-086",
+    "date": "2026-08-18",
+    "category": "Pendidikan",
+    "merchant": "Fotokopi Kampus",
+    "amount": 191000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-087",
+    "date": "2026-08-18",
+    "category": "Belanja",
+    "merchant": "Alfamart",
+    "amount": 203000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-088",
+    "date": "2026-08-19",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 55500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-089",
+    "date": "2026-08-19",
+    "category": "Hiburan",
+    "merchant": "CGV",
+    "amount": 55000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-090",
+    "date": "2026-08-19",
+    "category": "Transportasi",
+    "merchant": "Pertamina",
+    "amount": 28500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-091",
+    "date": "2026-08-20",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 18500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-092",
+    "date": "2026-08-20",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 36500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-093",
+    "date": "2026-08-21",
+    "category": "Belanja",
+    "merchant": "Tokopedia",
+    "amount": 189500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-094",
+    "date": "2026-08-23",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 21500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-095",
+    "date": "2026-08-24",
+    "category": "Hiburan",
+    "merchant": "Steam",
+    "amount": 127500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-096",
+    "date": "2026-08-24",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 20000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-097",
+    "date": "2026-08-26",
+    "category": "Belanja",
+    "merchant": "Alfamart",
+    "amount": 191500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-098",
+    "date": "2026-08-30",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 59000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-099",
+    "date": "2026-09-02",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 31500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-100",
+    "date": "2026-09-03",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 38000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-101",
+    "date": "2026-09-05",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 56500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-102",
+    "date": "2026-09-05",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 56000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-103",
+    "date": "2026-09-05",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 13000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-104",
+    "date": "2026-09-07",
+    "category": "Kesehatan",
+    "merchant": "Apotek K24",
+    "amount": 107000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-105",
+    "date": "2026-09-07",
+    "category": "Transportasi",
+    "merchant": "Grab",
+    "amount": 33500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-106",
+    "date": "2026-09-07",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 36000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-107",
+    "date": "2026-09-08",
+    "category": "Tagihan",
+    "merchant": "PLN Token",
+    "amount": 83000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-108",
+    "date": "2026-09-10",
+    "category": "Hiburan",
+    "merchant": "Netflix",
+    "amount": 73500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-109",
+    "date": "2026-09-10",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 53000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-110",
+    "date": "2026-09-11",
+    "category": "Transportasi",
+    "merchant": "Parkir",
+    "amount": 27500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-111",
+    "date": "2026-09-12",
+    "category": "Hiburan",
+    "merchant": "Spotify",
+    "amount": 122000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-112",
+    "date": "2026-09-14",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 36000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-113",
+    "date": "2026-09-15",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 46000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-114",
+    "date": "2026-09-15",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 31500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-115",
+    "date": "2026-09-16",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 15500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-116",
+    "date": "2026-09-16",
+    "category": "Transportasi",
+    "merchant": "Parkir",
+    "amount": 38000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-117",
+    "date": "2026-09-18",
+    "category": "Transportasi",
+    "merchant": "Pertamina",
+    "amount": 36000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-118",
+    "date": "2026-09-19",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 45000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-119",
+    "date": "2026-09-20",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 36500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-120",
+    "date": "2026-09-20",
+    "category": "Belanja",
+    "merchant": "Shopee",
+    "amount": 262500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-121",
+    "date": "2026-09-20",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 16500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-122",
+    "date": "2026-09-21",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 48000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-123",
+    "date": "2026-09-21",
+    "category": "Transportasi",
+    "merchant": "Parkir",
+    "amount": 34000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-124",
+    "date": "2026-09-21",
+    "category": "Transportasi",
+    "merchant": "Grab",
+    "amount": 42000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-125",
+    "date": "2026-09-22",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 36500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-126",
+    "date": "2026-09-24",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 41000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-127",
+    "date": "2026-09-26",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 22500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-128",
+    "date": "2026-09-27",
+    "category": "Tagihan",
+    "merchant": "PLN Token",
+    "amount": 251500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-129",
+    "date": "2026-09-28",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 29500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-130",
+    "date": "2026-09-29",
+    "category": "Hiburan",
+    "merchant": "Netflix",
+    "amount": 34000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-131",
+    "date": "2026-09-29",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 25000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-132",
+    "date": "2026-09-29",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 37500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-133",
+    "date": "2026-09-30",
+    "category": "Tagihan",
+    "merchant": "Telkomsel",
+    "amount": 97500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-134",
+    "date": "2026-09-30",
+    "category": "Kesehatan",
+    "merchant": "Klinik Kampus",
+    "amount": 143000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-135",
+    "date": "2026-10-01",
+    "category": "Pendidikan",
+    "merchant": "Fotokopi Kampus",
+    "amount": 245000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-136",
+    "date": "2026-10-03",
+    "category": "Belanja",
+    "merchant": "Tokopedia",
+    "amount": 43500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-137",
+    "date": "2026-10-03",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 29500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-138",
+    "date": "2026-10-03",
+    "category": "Pendidikan",
+    "merchant": "Udemy",
+    "amount": 151000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-139",
+    "date": "2026-10-06",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 18500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-140",
+    "date": "2026-10-07",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 38000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-141",
+    "date": "2026-10-08",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 190000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-142",
+    "date": "2026-10-08",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 25500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-143",
+    "date": "2026-10-11",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 45000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-144",
+    "date": "2026-10-11",
+    "category": "Hiburan",
+    "merchant": "Spotify",
+    "amount": 43000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-145",
+    "date": "2026-10-12",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 30500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-146",
+    "date": "2026-10-12",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 48000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-147",
+    "date": "2026-10-14",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 41000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-148",
+    "date": "2026-10-14",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 21000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-149",
+    "date": "2026-10-14",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 35000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-150",
+    "date": "2026-10-16",
+    "category": "Kesehatan",
+    "merchant": "Halodoc",
+    "amount": 41000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-151",
+    "date": "2026-10-16",
+    "category": "Belanja",
+    "merchant": "Tokopedia",
+    "amount": 296000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-152",
+    "date": "2026-10-18",
+    "category": "Belanja",
+    "merchant": "Uniqlo",
+    "amount": 289500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-153",
+    "date": "2026-10-20",
+    "category": "Hiburan",
+    "merchant": "Steam",
+    "amount": 342000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-154",
+    "date": "2026-10-22",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 28000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-155",
+    "date": "2026-10-23",
+    "category": "Hiburan",
+    "merchant": "Netflix",
+    "amount": 356000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-156",
+    "date": "2026-10-23",
+    "category": "Kesehatan",
+    "merchant": "Apotek K24",
+    "amount": 113000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-157",
+    "date": "2026-10-24",
+    "category": "Belanja",
+    "merchant": "Uniqlo",
+    "amount": 322000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-158",
+    "date": "2026-10-24",
+    "category": "Belanja",
+    "merchant": "Uniqlo",
+    "amount": 287500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-159",
+    "date": "2026-10-25",
+    "category": "Tagihan",
+    "merchant": "PDAM",
+    "amount": 292000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-160",
+    "date": "2026-10-28",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 32000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-161",
+    "date": "2026-10-28",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 37500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-162",
+    "date": "2026-10-30",
+    "category": "Transportasi",
+    "merchant": "Grab",
+    "amount": 37000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-163",
+    "date": "2026-10-30",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 46000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-164",
+    "date": "2026-10-30",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 33000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-165",
+    "date": "2026-10-31",
+    "category": "Hiburan",
+    "merchant": "Netflix",
+    "amount": 70500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-166",
+    "date": "2026-11-01",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 196000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-167",
+    "date": "2026-11-02",
+    "category": "Kesehatan",
+    "merchant": "Halodoc",
+    "amount": 23500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-168",
+    "date": "2026-11-02",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 58000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-169",
+    "date": "2026-11-02",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 31500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-170",
+    "date": "2026-11-04",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 45000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-171",
+    "date": "2026-11-04",
+    "category": "Belanja",
+    "merchant": "Tokopedia",
+    "amount": 204000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-172",
+    "date": "2026-11-04",
+    "category": "Transportasi",
+    "merchant": "Parkir",
+    "amount": 16000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-173",
+    "date": "2026-11-05",
+    "category": "Kesehatan",
+    "merchant": "Halodoc",
+    "amount": 193500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-174",
+    "date": "2026-11-05",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 58000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-175",
+    "date": "2026-11-05",
+    "category": "Hiburan",
+    "merchant": "Netflix",
+    "amount": 131000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-176",
+    "date": "2026-11-07",
+    "category": "Belanja",
+    "merchant": "Alfamart",
+    "amount": 45000,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-177",
+    "date": "2026-11-07",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 21000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-178",
+    "date": "2026-11-07",
+    "category": "Belanja",
+    "merchant": "Alfamart",
+    "amount": 185500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-179",
+    "date": "2026-11-10",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 50000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-180",
+    "date": "2026-11-11",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 27500,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-181",
+    "date": "2026-11-12",
+    "category": "Makanan & Minuman",
+    "merchant": "Mie Gacoan",
+    "amount": 59000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-182",
+    "date": "2026-11-14",
+    "category": "Belanja",
+    "merchant": "Alfamart",
+    "amount": 84500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-183",
+    "date": "2026-11-15",
+    "category": "Hiburan",
+    "merchant": "Spotify",
+    "amount": 48500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-184",
+    "date": "2026-11-16",
+    "category": "Pendidikan",
+    "merchant": "Udemy",
+    "amount": 176500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-185",
+    "date": "2026-11-16",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 23000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-186",
+    "date": "2026-11-18",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 29500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-187",
+    "date": "2026-11-18",
+    "category": "Tagihan",
+    "merchant": "IndiHome",
+    "amount": 300000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-188",
+    "date": "2026-11-20",
+    "category": "Transportasi",
+    "merchant": "Pertamina",
+    "amount": 30000,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-189",
+    "date": "2026-11-21",
+    "category": "Makanan & Minuman",
+    "merchant": "ShopeeFood",
+    "amount": 15500,
+    "payment_method": "Debit"
+  },
+  {
+    "id": "EXP-190",
+    "date": "2026-11-21",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 27500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-191",
+    "date": "2026-11-21",
+    "category": "Makanan & Minuman",
+    "merchant": "Kopi Kenangan",
+    "amount": 21500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-192",
+    "date": "2026-11-23",
+    "category": "Makanan & Minuman",
+    "merchant": "Indomaret",
+    "amount": 35000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-193",
+    "date": "2026-11-24",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 45000,
+    "payment_method": "QRIS"
+  },
+  {
+    "id": "EXP-194",
+    "date": "2026-11-25",
+    "category": "Transportasi",
+    "merchant": "Gojek",
+    "amount": 15000,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-195",
+    "date": "2026-11-25",
+    "category": "Belanja",
+    "merchant": "Alfamart",
+    "amount": 203500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-196",
+    "date": "2026-11-27",
+    "category": "Kesehatan",
+    "merchant": "Apotek K24",
+    "amount": 48500,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-197",
+    "date": "2026-11-28",
+    "category": "Makanan & Minuman",
+    "merchant": "Warteg Bahari",
+    "amount": 39500,
+    "payment_method": "Cash"
+  },
+  {
+    "id": "EXP-198",
+    "date": "2026-11-28",
+    "category": "Transportasi",
+    "merchant": "KRL Commuter",
+    "amount": 10500,
+    "payment_method": "Kartu Kredit"
+  },
+  {
+    "id": "EXP-199",
+    "date": "2026-11-28",
+    "category": "Makanan & Minuman",
+    "merchant": "GoFood",
+    "amount": 58000,
+    "payment_method": "E-Wallet"
+  },
+  {
+    "id": "EXP-200",
+    "date": "2026-11-29",
+    "category": "Belanja",
+    "merchant": "Alfamart",
+    "amount": 44000,
+    "payment_method": "Debit"
+  }
+]
